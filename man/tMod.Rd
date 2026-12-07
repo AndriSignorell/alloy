@@ -7,11 +7,11 @@
 \alias{plot.TMod}
 \title{Compare multiple statistical models}
 \usage{
-tMod(..., FUN = NULL, order = NA, verbose = FALSE)
+tMod(..., FUN = NULL, order = NA, output = c("default", "extended"))
 
-\method{print}{TMod}(x, digits = 3, naForm = "-", verbose = NULL, ...)
+\method{print}{TMod}(x, digits = 3, naForm = "-", output = NULL, ...)
 
-\method{format}{TMod}(x, digits = 3, naForm = "-", verbose = NULL, ...)
+\method{format}{TMod}(x, digits = 3, naForm = "-", output = NULL, ...)
 
 \method{plot}{TMod}(x, terms = NULL, intercept = FALSE, ...)
 }
@@ -29,7 +29,10 @@ shows the estimate followed by significance stars.}
 
 \item{order}{Optional ordering of models}
 
-\item{verbose}{Logical; if \code{TRUE}, show extended statistics}
+\item{output}{Character string, either \code{"default"} for the main model
+statistics or \code{"extended"} for all of them. For \code{print()} and
+\code{format()}, \code{NULL} (default) uses the value given to
+\code{tMod()}.}
 
 \item{x}{A \code{"TMod"} object}
 
@@ -80,6 +83,7 @@ the model object of the underlying fitting function.
 m1 <- lm(mpg ~ wt, data = mtcars)
 m2 <- lm(mpg ~ wt + hp, data = mtcars)
 tMod(m1, m2)
+tMod(m1, m2, output = "extended")     # all model statistics
 
 # --- Generalized linear models ---
 g1 <- glm(am ~ wt, data = mtcars, family = binomial)

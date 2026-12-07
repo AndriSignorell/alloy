@@ -29,7 +29,10 @@
 #'   The arguments are matched by position. The default (\code{NULL})
 #'   shows the estimate followed by significance stars.
 #' @param order Optional ordering of models
-#' @param verbose Logical; if \code{TRUE}, show extended statistics
+#' @param output Character string, either \code{"default"} for the main model
+#'   statistics or \code{"extended"} for all of them. For \code{print()} and
+#'   \code{format()}, \code{NULL} (default) uses the value given to
+#'   \code{tMod()}.
 #'
 #' @return
 #' An object of class \code{"TMod"} with components:
@@ -47,6 +50,7 @@
 #' m1 <- lm(mpg ~ wt, data = mtcars)
 #' m2 <- lm(mpg ~ wt + hp, data = mtcars)
 #' tMod(m1, m2)
+#' tMod(m1, m2, output = "extended")     # all model statistics
 #'
 #' # --- Generalized linear models ---
 #' g1 <- glm(am ~ wt, data = mtcars, family = binomial)
@@ -88,8 +92,10 @@
 #'
 #'
 #' @export
-tMod <- function(..., FUN = NULL, order = NA, verbose = FALSE){
+tMod <- function(..., FUN = NULL, order = NA,
+                 output = c("default", "extended")){
   
+  output <- match.arg(output)
 
   if(is.null(FUN)){
     FUN <- function(est, se, tval, pval, lci, uci){
@@ -192,7 +198,7 @@ tMod <- function(..., FUN = NULL, order = NA, verbose = FALSE){
   
   structure(
     list(m, mm, lcoef = lapply(lst, `[[`, "coef"),
-         mall = mall, terms = mterms, verbose = verbose),
+         mall = mall, terms = mterms, output = output),
     class = "TMod"
   )
   
@@ -205,9 +211,9 @@ tMod <- function(..., FUN = NULL, order = NA, verbose = FALSE){
 #' @param digits Number of digits for printing
 #' @param naForm String used for missing values
 #' @export
-print.TMod <- function(x, digits = 3, naForm = "-", verbose = NULL, ...){
+print.TMod <- function(x, digits = 3, naForm = "-", output = NULL, ...){
 
-  f <- format(x, digits = digits, naForm = naForm, verbose = verbose)
+  f <- format(x, digits = digits, naForm = naForm, output = output)
 
   m <- rbind(
     f$coef,
@@ -230,14 +236,14 @@ print.TMod <- function(x, digits = 3, naForm = "-", verbose = NULL, ...){
 #'   strings with identical column names. Used by \code{print()} and by
 #'   \code{pons::toWrd()}.
 #' @export
-format.TMod <- function(x, digits = 3, naForm = "-", verbose = NULL, ...){
+format.TMod <- function(x, digits = 3, naForm = "-", output = NULL, ...){
 
-  verbose <- if(!is.null(verbose)) verbose else x$verbose
+  output <- match.arg(output %||% x$output, c("default", "extended"))
 
   cf <- x[[1]]
   st <- x[[2]]
 
-  if(!verbose)
+  if(output == "default")
     st <- st[match(c("adj.r.squared", "AIC", "N", "NAs", "n vars", "n coef",
                      "MAE", "RMSE", "McFadden", "Ferrari"),
                    st$stat, nomatch = 0), , drop = FALSE]

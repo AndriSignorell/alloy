@@ -56,10 +56,45 @@ devtools::load_all()
 
 devtools::test()
 devtools::run_examples()
-devtools::install()
+devtools::install(upgrade = FALSE)
 
 
 pkgdown::build_site()
+
+
+# == 0  where we are ========================================================
+
+pkgName   <- unname(read.dcf("DESCRIPTION")[1L, "Package"])
+suiteRoot <- dirname(getwd())                       # e.g. C:/temp
+suite     <- c("bedrock", "pharos", "lumen", "DescToolsX",
+               "alloy", "pons", "swissValet")       # in order of dependency
+hasSrc    <- dir.exists("src")
+
+pkgName; suiteRoot; hasSrc
+
+
+# == 1  the daily cycle =====================================================
+
+if (hasSrc) Rcpp::compileAttributes()
+if (hasSrc) pkgbuild::clean_dll()                   # after changes in src/ that do not rebuild
+
+devtools::document()
+devtools::load_all()
+
+devtools::test()
+devtools::test(filter = "auditNames")               # one test file: filter is a regex on its name
+testthat::test_local(reporter = "progress")
+devtools::run_examples()
+
+rstudioapi::restartSession()                        # Ctrl+Shift+F10; needed before install on Windows
+devtools::install(dependencies = FALSE, upgrade = FALSE)
+
+
+# == 2  checks ==============================================================
+
+devtools::check()
+devtools::check(args = "--as-cran")
+devtools::check(run_dont_test = TRUE)
 
 
 

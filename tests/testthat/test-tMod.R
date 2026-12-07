@@ -43,3 +43,30 @@ test_that("lme4 models are summarised, also when fitted with fitMod()", {
   expect_equal(st$l1[st$stat == "n vars"], 1)
 
 })
+
+
+test_that("output selects the statistics, in tMod(), print() and format()", {
+
+  m1 <- lm(mpg ~ wt, data = mtcars)
+  m2 <- lm(mpg ~ wt + hp, data = mtcars)
+
+  d <- tMod(m1, m2)
+  e <- tMod(m1, m2, output = "extended")
+
+  # the argument is not taken for a model
+  expect_identical(colnames(e[[1]]), c("coef", "m1", "m2"))
+  expect_identical(d[[2]], e[[2]])
+
+  expect_identical(nrow(format(e)$stats), nrow(e[[2]]))
+  expect_lt(nrow(format(d)$stats), nrow(d[[2]]))
+
+  # a level given to format() or print() wins
+  expect_identical(format(d, output = "extended"), format(e))
+  expect_identical(format(e, output = "default"), format(d))
+  expect_identical(capture.output(print(d, output = "extended")),
+                   capture.output(print(e)))
+
+  expect_error(tMod(m1, m2, output = "all"), "should be one of")
+  expect_error(format(d, output = "all"), "should be one of")
+
+})
