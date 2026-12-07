@@ -70,3 +70,54 @@ test_that("output selects the statistics, in tMod(), print() and format()", {
   expect_error(format(d, output = "all"), "should be one of")
 
 })
+
+
+test_that("the statistics carry plain names, degrees of freedom no decimals", {
+
+  m0 <- lm(mpg ~ 1, data = mtcars)
+  m1 <- lm(mpg ~ wt, data = mtcars)
+
+  nm <- names(tModSummary(m1)$statsx)
+  expect_true(all(c("F", "numdf", "dendf", "p") %in% nm))
+  # also without F statistic, so that both models share the rows
+  expect_identical(names(tModSummary(m0)$statsx), nm)
+
+  st <- format(tMod(m1, output = "extended"))$stats
+  expect_identical(trimws(as.character(st[[2]][st[[1]] == "numdf"])), "1")
+  expect_identical(trimws(as.character(st[[2]][st[[1]] == "dendf"])), "30")
+
+  cx <- survival::coxph(survival::Surv(time, status) ~ age, survival::lung)
+  expect_true("Concordance" %in% names(tModSummary(cx)$statsx))
+
+})
+
+
+test_that("the overall test of lmrob is the robust Wald test", {
+
+  skip_if_not_installed("robustbase")
+
+  set.seed(1)
+  r0 <- robustbase::lmrob(mpg ~ 1, mtcars)
+  r1 <- robustbase::lmrob(mpg ~ wt, mtcars)
+  r2 <- robustbase::lmrob(mpg ~ wt + hp, mtcars)
+  rn <- robustbase::lmrob(mpg ~ 0 + wt + hp, mtcars)
+
+  st <- tModSummary(r2)$statsx
+  av <- anova(r2, r0, test = "Wald")
+  expect_equal(st[["F"]] * st[["numdf"]], av[2, "Test.Stat"])
+  expect_identical(unname(st[c("numdf", "dendf")]), c(2, 29))
+
+  # one regressor: the square of its t value
+  s1 <- tModSummary(r1)$statsx
+  cf <- summary(r1)$coefficients["wt", ]
+  expect_equal(s1[["F"]], cf[["t value"]]^2)
+  expect_equal(s1[["p"]], cf[["Pr(>|t|)"]])
+
+  # nothing to test, and no intercept
+  expect_true(all(is.na(tModSummary(r0)$statsx[c("F", "numdf", "dendf", "p")])))
+  expect_identical(tModSummary(rn)$statsx[["numdf"]], 2)
+
+  # the rows are shared with lm
+  expect_true(all(c("F", "numdf", "dendf", "p") %in% names(st)))
+
+})

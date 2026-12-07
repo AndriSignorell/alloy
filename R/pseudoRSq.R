@@ -237,7 +237,11 @@ pseudoRSq <- function(fit, which = "McFadden") {
 
   # logLik() does not attach nobs everywhere, and polr keeps the number of
   # rows in $n but the weighted case count in $nobs
-  n <- attr(loglik, "nobs")
+  #
+  # glm: nobs() rather than the attribute. Both are to omit cases with zero
+  # prior weight, but logLik.glm() counted them in R versions before the fix
+  # of PR#16008.
+  n <- if (type == "glm") stats::nobs(x) else attr(loglik, "nobs")
 
   if (is.null(n)) {
     n <- if (type == "vglm") {

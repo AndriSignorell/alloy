@@ -652,7 +652,8 @@ test_that(".getModelInfo reports the trial count as effective sample size", {
 
   info <- .getModelInfo(binomFits()$matrix)
 
-  expect_equal(info$n, nrow(groupedBinom))
+  # the empty cell does not count
+  expect_equal(info$n, sum(groupedBinom$total > 0))
   expect_equal(info$nEff, sum(groupedBinom$total))
 
   info <- .getModelInfo(binaryFit())

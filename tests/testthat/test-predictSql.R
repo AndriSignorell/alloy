@@ -394,8 +394,14 @@ test_that("UPDATE and CREATE are executed", {
 
 test_that("zeroinfl", {
   skip_if_not_installed("pscl")
-  dat <- transform(cars, n = carb - 1L)
-  fit <- fitMod(n ~ wt + cyl | hp, dat, engine = "zeroinfl")
+  # A model with real zero inflation. The former one (mtcars) was separated:
+  # its zero probabilities were about 1e-15, where predict() cuts them off at
+  # .Machine$double.eps and the comparison tested nothing but rounding.
+  dat <- BioChemists
+  fit <- fitMod(art ~ fem + ment | phd + mar, dat, engine = "zeroinfl")
+  p0  <- predict(fit, newdata = dat, type = "zero")
+  expect_true(all(p0 > 1e-4 & p0 < 1 - 1e-4))
+
   for (type in c("response", "count", "zero"))
     expect_equal(sqlPredict(fit, dat, type = type)$PRED,
                  unname(predict(fit, newdata = dat, type = type)))

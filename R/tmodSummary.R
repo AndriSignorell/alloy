@@ -83,7 +83,9 @@ tModSummary.lm <- function(x, conf.level = 0.95, ...){
   fit <- fitted(x)
   y   <- model.response(model.frame(x))
   
-  fstats <- sm$fstatistic
+  # unnamed: c(numdf = <value named "numdf">) composes "numdf.numdf", which
+  # format.TMod() does not recognise as a count
+  fstats <- unname(sm$fstatistic)
   if(!is.null(fstats)){
     Fval  <- fstats[1]
     numdf <- fstats[2]
@@ -153,13 +155,19 @@ tModSummary.lmrob <- function(x, conf.level = 0.95, ...){
   fit <- fitted(x)
   y   <- model.response(model.frame(x))
   
-  # F-statistics (lmrob uses different structure!)
-  df <- sm$df
-  if(!is.null(df) && length(df) >= 3){
-    Fval  <- df[1]
-    numdf <- df[3]
-    dendf <- df[2]
-    pF    <- pf(Fval, dendf, numdf, lower.tail = FALSE)
+  # summary.lmrob() reports no overall test: robust Wald test of all
+  # coefficients but the intercept, as F statistic. With one regressor this
+  # is the square of its t value, with the same p-value.
+  b <- coef(x)
+  b <- b[!is.na(b) & names(b) != "(Intercept)"]
+  
+  numdf <- length(b)
+  
+  if(numdf > 0L){
+    V     <- vcov(x)[names(b), names(b), drop = FALSE]
+    Fval  <- drop(b %*% solve(V, b)) / numdf
+    dendf <- x$df.residual
+    pF    <- pf(Fval, numdf, dendf, lower.tail = FALSE)
   } else {
     Fval <- numdf <- dendf <- pF <- NA
   }
@@ -402,7 +410,7 @@ tModSummary.coxph <- function(x, conf.level = 0.95, ...){
     AIC    = AIC(x),
     BIC    = BIC(x),
     
-    "Concordance" = sm$concordance[1],
+    "Concordance" = unname(sm$concordance[1]),
     
     N   = sm$n,
     NAs = ifelse(is.null(x$na.action), 0, length(x$na.action)),
