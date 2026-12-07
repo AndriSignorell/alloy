@@ -6,13 +6,13 @@ extracting coefficients, confidence intervals, and model statistics.
 ## Usage
 
 ``` r
-tMod(..., FUN = NULL, order = NA, verbose = FALSE)
+tMod(..., FUN = NULL, order = NA, output = c("default", "extended"))
 
 # S3 method for class 'TMod'
-print(x, digits = 3, naForm = "-", verbose = NULL, ...)
+print(x, digits = 3, naForm = "-", output = NULL, ...)
 
 # S3 method for class 'TMod'
-format(x, digits = 3, naForm = "-", verbose = NULL, ...)
+format(x, digits = 3, naForm = "-", output = NULL, ...)
 
 # S3 method for class 'TMod'
 plot(x, terms = NULL, intercept = FALSE, ...)
@@ -38,9 +38,13 @@ plot(x, terms = NULL, intercept = FALSE, ...)
 
   Optional ordering of models
 
-- verbose:
+- output:
 
-  Logical; if `TRUE`, show extended statistics
+  Character string, either `"default"` for the main model statistics or
+  `"extended"` for all of them. For
+  [`print()`](https://rdrr.io/r/base/print.html) and
+  [`format()`](https://rdrr.io/r/base/format.html), `NULL` (default)
+  uses the value given to `tMod()`.
 
 - x:
 
@@ -125,6 +129,31 @@ tMod(m1, m2)
 #> 10        n coef          2                 3       
 #> 11           MAE         2.341             1.901    
 #> 12          RMSE         2.949             2.469    
+tMod(m1, m2, output = "extended")     # all model statistics
+#>             coef            m1                m2    
+#> 1    (Intercept)        37.285 ***        37.227 ***
+#> 2             wt        -5.344 ***        -3.878 ***
+#> 3             hp          -               -0.032 ** 
+#> 4            ---                                    
+#> 5          sigma         3.046             2.593    
+#> 6      r.squared         0.753             0.827    
+#> 7  adj.r.squared         0.745             0.815    
+#> 8         n vars          1                 2       
+#> 9         n coef          2                 3       
+#> 10       F.value        91.375            69.211    
+#> 11   numdf.numdf         1.000             2.000    
+#> 12   dendf.dendf        30.000            29.000    
+#> 13       p.value         1.294e-10         9.109e-12
+#> 14             N         32                32       
+#> 15           NAs          0                 0       
+#> 16        logLik       -80.015           -74.326    
+#> 17      deviance       278.322           195.048    
+#> 18           AIC       166.029           156.652    
+#> 19           BIC       170.427           162.515    
+#> 20           MAE         2.341             1.901    
+#> 21          MAPE         0.126             0.097    
+#> 22           MSE         8.698             6.095    
+#> 23          RMSE         2.949             2.469    
 
 # --- Generalized linear models ---
 g1 <- glm(am ~ wt, data = mtcars, family = binomial)
