@@ -140,10 +140,10 @@ tMod(m1, m2, output = "extended")     # all model statistics
 #> 7  adj.r.squared         0.745             0.815    
 #> 8         n vars          1                 2       
 #> 9         n coef          2                 3       
-#> 10       F.value        91.375            69.211    
-#> 11   numdf.numdf         1.000             2.000    
-#> 12   dendf.dendf        30.000            29.000    
-#> 13       p.value         1.294e-10         9.109e-12
+#> 10             F        91.375            69.211    
+#> 11         numdf          1                 2       
+#> 12         dendf         30                29       
+#> 13             p         1.294e-10         9.109e-12
 #> 14             N         32                32       
 #> 15           NAs          0                 0       
 #> 16        logLik       -80.015           -74.326    
