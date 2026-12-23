@@ -71,6 +71,7 @@ analyze and compare ROC curves. *BMC Bioinformatics*, **12**, 77.
 
 Other roc:
 [`bestCut()`](https://andrisignorell.github.io/alloy/reference/bestCut.md),
+[`confint.roc()`](https://andrisignorell.github.io/alloy/reference/confint.roc.md),
 [`lift()`](https://andrisignorell.github.io/alloy/reference/lift.md),
 [`roc()`](https://andrisignorell.github.io/alloy/reference/roc.md)
 

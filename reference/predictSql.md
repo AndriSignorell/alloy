@@ -220,30 +220,30 @@ predictSql(fitLogit, table = "LAB.ADMIT", type = "response",
            into = "P_ADMIT")
 #> UPDATE LAB.ADMIT
 #> SET P_ADMIT =
-#>   CASE WHEN (-3.9899790733310319e+00
-#>   + 2.2644257861791518e-03 * gre
-#>   + 8.0403754928022186e-01 * gpa
+#>   CASE WHEN (-3.989979073331031e+00
+#>   + 2.2644257861791526e-03 * gre
+#>   + 8.0403754928022142e-01 * gpa
 #>   + CASE
 #>     WHEN rank = '1' THEN 0e+00
 #>     WHEN rank = '2' THEN -6.7544292796356076e-01
-#>     WHEN rank = '3' THEN -1.3402039164678872e+00
-#>     WHEN rank = '4' THEN -1.5514636769180703e+00
-#>   END) > 7e2 THEN 1e0 WHEN (-3.9899790733310319e+00
-#>   + 2.2644257861791518e-03 * gre
-#>   + 8.0403754928022186e-01 * gpa
+#>     WHEN rank = '3' THEN -1.3402039164678867e+00
+#>     WHEN rank = '4' THEN -1.55146367691807e+00
+#>   END) > 7e2 THEN 1e0 WHEN (-3.989979073331031e+00
+#>   + 2.2644257861791526e-03 * gre
+#>   + 8.0403754928022142e-01 * gpa
 #>   + CASE
 #>     WHEN rank = '1' THEN 0e+00
 #>     WHEN rank = '2' THEN -6.7544292796356076e-01
-#>     WHEN rank = '3' THEN -1.3402039164678872e+00
-#>     WHEN rank = '4' THEN -1.5514636769180703e+00
-#>   END) < -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-(-3.9899790733310319e+00
-#>   + 2.2644257861791518e-03 * gre
-#>   + 8.0403754928022186e-01 * gpa
+#>     WHEN rank = '3' THEN -1.3402039164678867e+00
+#>     WHEN rank = '4' THEN -1.55146367691807e+00
+#>   END) < -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-(-3.989979073331031e+00
+#>   + 2.2644257861791526e-03 * gre
+#>   + 8.0403754928022142e-01 * gpa
 #>   + CASE
 #>     WHEN rank = '1' THEN 0e+00
 #>     WHEN rank = '2' THEN -6.7544292796356076e-01
-#>     WHEN rank = '3' THEN -1.3402039164678872e+00
-#>     WHEN rank = '4' THEN -1.5514636769180703e+00
+#>     WHEN rank = '3' THEN -1.3402039164678867e+00
+#>     WHEN rank = '4' THEN -1.55146367691807e+00
 #>   END))) END;
 
 # the same by key: a MERGE that computes the linear predictor once
@@ -255,14 +255,14 @@ predictSql(fitLogit, table = "LAB.ADMIT", type = "response",
 #>     CASE WHEN ETA_ > 7e2 THEN 1e0 WHEN ETA_ < -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-ETA_)) END AS P_ADMIT
 #>   FROM (
 #>     SELECT ID,
-#>       -3.9899790733310319e+00
-#>       + 2.2644257861791518e-03 * gre
-#>       + 8.0403754928022186e-01 * gpa
+#>       -3.989979073331031e+00
+#>       + 2.2644257861791526e-03 * gre
+#>       + 8.0403754928022142e-01 * gpa
 #>       + CASE
 #>         WHEN rank = '1' THEN 0e+00
 #>         WHEN rank = '2' THEN -6.7544292796356076e-01
-#>         WHEN rank = '3' THEN -1.3402039164678872e+00
-#>         WHEN rank = '4' THEN -1.5514636769180703e+00
+#>         WHEN rank = '3' THEN -1.3402039164678867e+00
+#>         WHEN rank = '4' THEN -1.55146367691807e+00
 #>       END AS ETA_
 #>     FROM LAB.ADMIT
 #>   ) q1
@@ -284,14 +284,14 @@ predictSql(fitLogit, table = "LAB.ADMIT", output = "both",
 #>     CASE WHEN ETA_ > 7e2 THEN 1e0 WHEN ETA_ < -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-ETA_)) END AS P_
 #>   FROM (
 #>     SELECT ID,
-#>       -3.9899790733310319e+00
-#>       + 2.2644257861791518e-03 * gre
-#>       + 8.0403754928022186e-01 * gpa
+#>       -3.989979073331031e+00
+#>       + 2.2644257861791526e-03 * gre
+#>       + 8.0403754928022142e-01 * gpa
 #>       + CASE
 #>         WHEN rank = '1' THEN 0e+00
 #>         WHEN rank = '2' THEN -6.7544292796356076e-01
-#>         WHEN rank = '3' THEN -1.3402039164678872e+00
-#>         WHEN rank = '4' THEN -1.5514636769180703e+00
+#>         WHEN rank = '3' THEN -1.3402039164678867e+00
+#>         WHEN rank = '4' THEN -1.55146367691807e+00
 #>       END AS ETA_
 #>     FROM LAB.ADMIT
 #>   ) q1
@@ -300,13 +300,13 @@ predictSql(fitLogit, table = "LAB.ADMIT", output = "both",
 # the linear predictor as a bare expression
 predictSql(fitLogit, type = "link", statement = "expr")
 #> -- PRED
-#> -3.9899790733310319e+00
-#>   + 2.2644257861791518e-03 * gre
-#>   + 8.0403754928022186e-01 * gpa
+#> -3.989979073331031e+00
+#>   + 2.2644257861791526e-03 * gre
+#>   + 8.0403754928022142e-01 * gpa
 #>   + CASE
 #>     WHEN rank = '1' THEN 0e+00
 #>     WHEN rank = '2' THEN -6.7544292796356076e-01
-#>     WHEN rank = '3' THEN -1.3402039164678872e+00
-#>     WHEN rank = '4' THEN -1.5514636769180703e+00
+#>     WHEN rank = '3' THEN -1.3402039164678867e+00
+#>     WHEN rank = '4' THEN -1.55146367691807e+00
 #>   END
 ```

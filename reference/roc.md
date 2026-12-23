@@ -72,6 +72,7 @@ probability output, supply the predictor vector explicitly via `x` and
 
 Other roc:
 [`bestCut()`](https://andrisignorell.github.io/alloy/reference/bestCut.md),
+[`confint.roc()`](https://andrisignorell.github.io/alloy/reference/confint.roc.md),
 [`lift()`](https://andrisignorell.github.io/alloy/reference/lift.md),
 [`rocTest()`](https://andrisignorell.github.io/alloy/reference/rocTest.md)
 

@@ -51,6 +51,12 @@ A `"ci.coords"` object as returned by
 [`ci.coords`](https://rdrr.io/pkg/pROC/man/ci.coords.html),
 [`roc`](https://andrisignorell.github.io/alloy/reference/roc.md)
 
+Other roc:
+[`bestCut()`](https://andrisignorell.github.io/alloy/reference/bestCut.md),
+[`lift()`](https://andrisignorell.github.io/alloy/reference/lift.md),
+[`roc()`](https://andrisignorell.github.io/alloy/reference/roc.md),
+[`rocTest()`](https://andrisignorell.github.io/alloy/reference/rocTest.md)
+
 ## Examples
 
 ``` r

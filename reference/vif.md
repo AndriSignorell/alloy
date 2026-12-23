@@ -52,13 +52,8 @@ For models without intercept, a warning is issued.
 
 ## See also
 
-Other regression.utils:
-[`coefCI()`](https://andrisignorell.github.io/alloy/reference/coefCI.md),
-[`pseudoRSq()`](https://andrisignorell.github.io/alloy/reference/pseudoRSq.md),
-[`rSq()`](https://andrisignorell.github.io/alloy/reference/rSq.md),
-[`refLevel()`](https://andrisignorell.github.io/alloy/reference/refLevel.md),
-[`response()`](https://andrisignorell.github.io/alloy/reference/response.md),
-[`varImp()`](https://andrisignorell.github.io/alloy/reference/varImp.md)
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
 
 ## Examples
 

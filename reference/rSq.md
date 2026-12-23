@@ -102,16 +102,11 @@ remains available via `conf.level = NA`.
 
 ## See also
 
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
+
 [`lm`](https://rdrr.io/r/stats/lm.html),
 [`summary.lm`](https://rdrr.io/r/stats/summary.lm.html)
-
-Other regression.utils:
-[`coefCI()`](https://andrisignorell.github.io/alloy/reference/coefCI.md),
-[`pseudoRSq()`](https://andrisignorell.github.io/alloy/reference/pseudoRSq.md),
-[`refLevel()`](https://andrisignorell.github.io/alloy/reference/refLevel.md),
-[`response()`](https://andrisignorell.github.io/alloy/reference/response.md),
-[`varImp()`](https://andrisignorell.github.io/alloy/reference/varImp.md),
-[`vif()`](https://andrisignorell.github.io/alloy/reference/vif.md)
 
 ## Examples
 

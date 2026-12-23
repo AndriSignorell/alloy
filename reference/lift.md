@@ -133,6 +133,7 @@ probabilities are systematically biased.
 
 Other roc:
 [`bestCut()`](https://andrisignorell.github.io/alloy/reference/bestCut.md),
+[`confint.roc()`](https://andrisignorell.github.io/alloy/reference/confint.roc.md),
 [`roc()`](https://andrisignorell.github.io/alloy/reference/roc.md),
 [`rocTest()`](https://andrisignorell.github.io/alloy/reference/rocTest.md)
 

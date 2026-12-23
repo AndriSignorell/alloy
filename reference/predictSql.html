@@ -23,7 +23,7 @@ they have in predict.FitMod."><meta property="og:image" content="https://andrisi
 
     <a class="navbar-brand me-2" href="../index.html">alloy</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.0.0.932</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.0.0.933</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -275,30 +275,30 @@ database treats them as floating point numbers.</p>
 <span class="r-in"><span>           into <span class="op">=</span> <span class="st">"P_ADMIT"</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> UPDATE LAB.ADMIT</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> SET P_ADMIT =</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   CASE WHEN (-3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   CASE WHEN (-3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.5514636769180703e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   END) &gt; 7e2 THEN 1e0 WHEN (-3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.55146367691807e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   END) &gt; 7e2 THEN 1e0 WHEN (-3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.5514636769180703e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   END) &lt; -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-(-3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.55146367691807e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   END) &lt; -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-(-3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.5514636769180703e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.55146367691807e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   END))) END;</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># the same by key: a MERGE that computes the linear predictor once</span></span></span>
@@ -310,14 +310,14 @@ database treats them as floating point numbers.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     CASE WHEN ETA_ &gt; 7e2 THEN 1e0 WHEN ETA_ &lt; -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-ETA_)) END AS P_ADMIT</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   FROM (</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     SELECT ID,</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       -3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       -3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>       + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '4' THEN -1.5514636769180703e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '4' THEN -1.55146367691807e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>       END AS ETA_</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     FROM LAB.ADMIT</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   ) q1</span>
@@ -339,14 +339,14 @@ database treats them as floating point numbers.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     CASE WHEN ETA_ &gt; 7e2 THEN 1e0 WHEN ETA_ &lt; -7e2 THEN 0e0 ELSE 1e0 / (1e0 + EXP(-ETA_)) END AS P_</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   FROM (</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     SELECT ID,</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       -3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>       + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       -3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>       + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>       + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '4' THEN -1.5514636769180703e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>         WHEN rank = '4' THEN -1.55146367691807e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>       END AS ETA_</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     FROM LAB.ADMIT</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   ) q1</span>
@@ -355,14 +355,14 @@ database treats them as floating point numbers.</p>
 <span class="r-in"><span><span class="co"># the linear predictor as a bare expression</span></span></span>
 <span class="r-in"><span><span class="fu">predictSql</span><span class="op">(</span><span class="va">fitLogit</span>, type <span class="op">=</span> <span class="st">"link"</span>, statement <span class="op">=</span> <span class="st">"expr"</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> -- PRED</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> -3.9899790733310319e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791518e-03 * gre</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022186e-01 * gpa</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> -3.989979073331031e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 2.2644257861791526e-03 * gre</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>   + 8.0403754928022142e-01 * gpa</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   + CASE</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '1' THEN 0e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '2' THEN -6.7544292796356076e-01</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678872e+00</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.5514636769180703e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '3' THEN -1.3402039164678867e+00</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     WHEN rank = '4' THEN -1.55146367691807e+00</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   END</span>
 <span class="r-in"><span></span></span>
 </code></pre></div>

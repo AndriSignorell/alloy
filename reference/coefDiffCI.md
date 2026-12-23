@@ -50,6 +50,13 @@ coefDiffCI(
 
 a named numeric vector with components `diff`, `lci`, and `uci`.
 
+## See also
+
+[`coefCI`](https://andrisignorell.github.io/alloy/reference/coefCI.md)
+
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
+
 ## Examples
 
 ``` r

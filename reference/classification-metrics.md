@@ -173,16 +173,18 @@ confusion(fit)
 #>                   Kappa : 0.1994
 #>  McNemar's Test P-Value : < 0.001
 #> 
-#>             Sensitivity : 0.2362
-#>             Specificity : 0.9304
-#>          Pos Pred Value : 0.6122
-#>          Neg Pred Value : 0.7236
-#>              Prevalence : 0.3175
-#>          Detection Rate : 0.0750
-#>    Detection Prevalence : 0.1225
+#>             Sensitivity : 0.2362  (0.1708, 0.3172)
+#>             Specificity : 0.9304  (0.8939, 0.9550)
+#>          Pos Pred Value : 0.6122  (0.4725, 0.7357)
+#>          Neg Pred Value : 0.7236  (0.6746, 0.7678)
+#>              Prevalence : 0.3175  (0.2738, 0.3647)
+#>          Detection Rate : 0.0750  (0.0530, 0.1050)
+#>    Detection Prevalence : 0.1225  (0.0939, 0.1583)
 #>       Balanced Accuracy : 0.5833
 #>                 F-Value : 0.3409
 #>     Matthews Cor.-Coef. : 0.2366
+#>    Pos Likelihood Ratio : 3.3941  (1.9987, 5.7570)
+#>    Neg Likelihood Ratio : 0.8209  (0.7313, 0.8988)
 #> 
 #>        'Positive' Class : 1
 #> 
@@ -203,16 +205,18 @@ confusion(fit, cutoff = 0.3)
 #>                   Kappa : 0.2258
 #>  McNemar's Test P-Value : < 0.001
 #> 
-#>             Sensitivity : 0.6693
-#>             Specificity : 0.5897
-#>          Pos Pred Value : 0.4315
-#>          Neg Pred Value : 0.7931
-#>              Prevalence : 0.3175
-#>          Detection Rate : 0.2125
-#>    Detection Prevalence : 0.4925
+#>             Sensitivity : 0.6693  (0.5836, 0.7451)
+#>             Specificity : 0.5897  (0.5305, 0.6465)
+#>          Pos Pred Value : 0.4315  (0.3643, 0.5013)
+#>          Neg Pred Value : 0.7931  (0.7322, 0.8431)
+#>              Prevalence : 0.3175  (0.2738, 0.3647)
+#>          Detection Rate : 0.2125  (0.1752, 0.2552)
+#>    Detection Prevalence : 0.4925  (0.4438, 0.5413)
 #>       Balanced Accuracy : 0.6295
 #>                 F-Value : 0.5247
 #>     Matthews Cor.-Coef. : 0.2412
+#>    Pos Likelihood Ratio : 1.6314  (1.3478, 1.9652)
+#>    Neg Likelihood Ratio : 0.5608  (0.4251, 0.7226)
 #> 
 #>        'Positive' Class : 1
 #> 
@@ -246,16 +250,18 @@ confusion(m, newdata = d$test)
 #>                   Kappa : 0.2385
 #>  McNemar's Test P-Value : 0.015
 #> 
-#>             Sensitivity : 0.3143
-#>             Specificity : 0.8941
-#>          Pos Pred Value : 0.5500
-#>          Neg Pred Value : 0.7600
-#>              Prevalence : 0.2917
-#>          Detection Rate : 0.0917
-#>    Detection Prevalence : 0.1667
+#>             Sensitivity : 0.3143  (0.1855, 0.4798)
+#>             Specificity : 0.8941  (0.8109, 0.9433)
+#>          Pos Pred Value : 0.5500  (0.3421, 0.7418)
+#>          Neg Pred Value : 0.7600  (0.6677, 0.8331)
+#>              Prevalence : 0.2917  (0.2178, 0.3784)
+#>          Detection Rate : 0.0917  (0.0520, 0.1567)
+#>    Detection Prevalence : 0.1667  (0.1106, 0.2435)
 #>       Balanced Accuracy : 0.6042
 #>                 F-Value : 0.4000
 #>     Matthews Cor.-Coef. : 0.2542
+#>    Pos Likelihood Ratio : 2.9683  (1.3620, 6.3826)
+#>    Neg Likelihood Ratio : 0.7669  (0.5776, 0.9333)
 #> 
 #>        'Positive' Class : 1
 #> 
@@ -282,16 +288,18 @@ confusion(g)
 #>                   Kappa : 0.8704
 #>  McNemar's Test P-Value : 1
 #> 
-#>             Sensitivity : 0.9231
-#>             Specificity : 0.9474
-#>          Pos Pred Value : 0.9231
-#>          Neg Pred Value : 0.9474
-#>              Prevalence : 0.4063
-#>          Detection Rate : 0.3750
-#>    Detection Prevalence : 0.4063
+#>             Sensitivity : 0.9231  (0.6669, 0.9863)
+#>             Specificity : 0.9474  (0.7536, 0.9906)
+#>          Pos Pred Value : 0.9231  (0.6669, 0.9863)
+#>          Neg Pred Value : 0.9474  (0.7536, 0.9906)
+#>              Prevalence : 0.4063  (0.2552, 0.5774)
+#>          Detection Rate : 0.3750  (0.2293, 0.5475)
+#>    Detection Prevalence : 0.4063  (0.2552, 0.5774)
 #>       Balanced Accuracy : 0.9352
 #>                 F-Value : 0.9231
 #>     Matthews Cor.-Coef. : 0.8704
+#>    Pos Likelihood Ratio : 17.5385  (3.6901, 99.1223)
+#>    Neg Likelihood Ratio : 0.0812  (0.0144, 0.3542)
 #> 
 #>        'Positive' Class : 1
 #> 

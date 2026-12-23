@@ -61,6 +61,9 @@ Invisibly returns `x`.
 
 [`varImp`](https://andrisignorell.github.io/alloy/reference/varImp.md)
 
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
+
 ## Examples
 
 ``` r

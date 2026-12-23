@@ -51,13 +51,8 @@ Confidence intervals are based on empirical quantiles.
 
 ## See also
 
-Other regression.utils:
-[`pseudoRSq()`](https://andrisignorell.github.io/alloy/reference/pseudoRSq.md),
-[`rSq()`](https://andrisignorell.github.io/alloy/reference/rSq.md),
-[`refLevel()`](https://andrisignorell.github.io/alloy/reference/refLevel.md),
-[`response()`](https://andrisignorell.github.io/alloy/reference/response.md),
-[`varImp()`](https://andrisignorell.github.io/alloy/reference/varImp.md),
-[`vif()`](https://andrisignorell.github.io/alloy/reference/vif.md)
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
 
 ## Examples
 

@@ -33,6 +33,11 @@ objects, which do not have a built-in method in base R.
 The data is extracted from the original model call. This may fail if the
 data is not available in the evaluation environment.
 
+## See also
+
+[regression-overview](https://andrisignorell.github.io/alloy/reference/regression-overview.md)
+for an overview of the regression utilities in alloy.
+
 ## Examples
 
 ``` r
