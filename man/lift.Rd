@@ -98,6 +98,7 @@ lift(fitLogit, nBins = 5)
 
 Other roc:
 \code{\link[=bestCut]{bestCut()}},
+\code{\link[=confint.roc]{confint.roc()}},
 \code{\link[=roc]{roc()}},
 \code{\link[=rocTest]{rocTest()}}
 }

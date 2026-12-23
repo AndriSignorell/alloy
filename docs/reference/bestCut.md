@@ -38,6 +38,7 @@ optima; the result is then a matrix with one row per tied optimum.
 [`roc`](https://rdrr.io/pkg/pROC/man/roc.html)
 
 Other roc:
+[`confint.roc()`](https://andrisignorell.github.io/alloy/reference/confint.roc.md),
 [`lift()`](https://andrisignorell.github.io/alloy/reference/lift.md),
 [`roc()`](https://andrisignorell.github.io/alloy/reference/roc.md),
 [`rocTest()`](https://andrisignorell.github.io/alloy/reference/rocTest.md)

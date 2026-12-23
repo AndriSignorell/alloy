@@ -22,8 +22,12 @@
 #' @seealso \code{\link[stats]{model.response}}, \code{\link[stats]{model.frame}}
 
 
-#' @family regression.utils  
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
 #' @concept regression
+#' @concept modelling
 #'
 #'
 #' @export

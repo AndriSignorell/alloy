@@ -26,6 +26,14 @@ model.
    \code{\link[=plotPartialResid]{plotPartialResid()}} \tab is this term linear in the logit \cr
    \code{\link[=plotBinnedResid]{plotBinnedResid()}} with \code{var} \tab where in this predictor does the fit break \cr
 }
+
+
+\strong{Building blocks} — for the numbers behind panel 1, or for several
+predictors on one page:\tabular{ll}{
+   Function \tab Purpose \cr
+   \code{\link[=binnedResid]{binnedResid()}} \tab compute the binned residuals without plotting \cr
+   \code{\link[=panelBinnedResid]{panelBinnedResid()}} \tab draw them as a panel of \code{\link[pharos:plotFacet]{pharos::plotFacet()}} \cr
+}
 }
 \section{Choosing among them}{
 

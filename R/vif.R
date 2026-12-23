@@ -39,7 +39,10 @@
 
 
 
-#' @family regression.utils  
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
 #' @concept regression  
 #' @concept multicollinearity
 #'
@@ -132,6 +135,13 @@ vif <- function(fit) {
 #'
 
 
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
+#' @concept regression
+#' @concept multicollinearity
+#'
 #' @method model.matrix gls
 #' @export
 model.matrix.gls <- function(object, ...) {

@@ -160,6 +160,7 @@
 #' @seealso \code{\link{predict.FitMod}}
 #' @family modelling
 #' @concept prediction
+#' @concept modelling
 #' @aliases PredictSql-class
 #' @importFrom methods setOldClass
 #' @exportClass PredictSql

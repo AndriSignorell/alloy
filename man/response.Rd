@@ -31,13 +31,8 @@ the return value.
 \seealso{
 \code{\link[stats]{model.response}}, \code{\link[stats]{model.frame}}
 
-Other regression.utils:
-\code{\link[=coefCI]{coefCI()}},
-\code{\link[=pseudoRSq]{pseudoRSq()}},
-\code{\link[=rSq]{rSq()}},
-\code{\link[=refLevel]{refLevel()}},
-\code{\link[=varImp]{varImp()}},
-\code{\link[=vif]{vif()}}
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 }
+\concept{modelling}
 \concept{regression}
-\concept{regression.utils}

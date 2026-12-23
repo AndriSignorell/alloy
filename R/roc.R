@@ -165,7 +165,7 @@ roc <- function(x, ref = NULL, ...) {
 #' @family roc
 #' @concept roc
 #' @concept model-evaluation
-#' @concept hypothesis-testing
+#' @concept hypothesis-test
 #'
 #' @export
 rocTest <- function(roc1, roc2, ...) {
@@ -218,6 +218,11 @@ rocTest <- function(roc1, roc2, ...) {
 #' confint(r, x = 0.5)          # CI at specificity = 0.5
 #' 
 #' @seealso \code{\link[pROC]{ci.coords}}, \code{\link{roc}}
+#'
+#' @family roc
+#' @concept roc
+#' @concept confidence-interval
+#'
 
 
 #' @export

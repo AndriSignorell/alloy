@@ -29,6 +29,15 @@ via `which`:
 | [`plotPartialResid()`](https://andrisignorell.github.io/alloy/reference/plotPartialResid.md) | is this term linear in the logit |
 | [`plotBinnedResid()`](https://andrisignorell.github.io/alloy/reference/plotBinnedResid.md) with `var` | where in this predictor does the fit break |
 
+**Building blocks** — for the numbers behind panel 1, or for several
+predictors on one page:
+
+|  |  |
+|----|----|
+| Function | Purpose |
+| [`binnedResid()`](https://andrisignorell.github.io/alloy/reference/binnedResid.md) | compute the binned residuals without plotting |
+| [`panelBinnedResid()`](https://andrisignorell.github.io/alloy/reference/panelBinnedResid.md) | draw them as a panel of [`pharos::plotFacet()`](https://andrisignorell.github.io/pharos/reference/plotFacet.html) |
+
 ## Choosing among them
 
 The three that answer different questions are the calibration curve, the

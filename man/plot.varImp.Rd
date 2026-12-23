@@ -49,4 +49,9 @@ plot(varImp(fitRf))
 }
 \seealso{
 \code{\link{varImp}}
+
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 }
+\concept{dotchart}
+\concept{feature-selection}

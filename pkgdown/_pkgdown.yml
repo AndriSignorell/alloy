@@ -34,6 +34,7 @@ reference:
   desc: |
     The unified fitting function and the methods that behave the same way whatever model was fitted underneath.
   contents:
+  - regression-overview
   - fitMod
   - print.FitMod
   - predict.FitMod

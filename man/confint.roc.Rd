@@ -40,4 +40,12 @@ confint(r, x = 0.5)          # CI at specificity = 0.5
 }
 \seealso{
 \code{\link[pROC]{ci.coords}}, \code{\link{roc}}
+
+Other roc:
+\code{\link[=bestCut]{bestCut()}},
+\code{\link[=lift]{lift()}},
+\code{\link[=roc]{roc()}},
+\code{\link[=rocTest]{rocTest()}}
 }
+\concept{confidence-interval}
+\concept{roc}

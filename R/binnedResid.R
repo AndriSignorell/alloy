@@ -161,7 +161,6 @@ binnedResid <- function(fit,
 #'
 #' @concept regression-diagnostics
 #' @concept binary-outcome
-#' @concept panel
 #'
 #' @examples
 #' fitLogit <- fitMod(admit ~ gre + gpa + rank, Admit, engine = "logit")

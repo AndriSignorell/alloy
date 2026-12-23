@@ -130,6 +130,7 @@
 #' @seealso \code{\link{fitMod}}, \code{\link{print.FitMod}}
 #' @family modelling
 #' @concept prediction
+#' @concept modelling
 #' @export
 predict.FitMod <- function(object, newdata = NULL,
                            output = c("prob", "class", "both", "where", "leaf"),

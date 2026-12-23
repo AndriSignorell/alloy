@@ -144,3 +144,4 @@ Other modelling:
 \code{\link{regression-metrics}}
 }
 \concept{modelling}
+\concept{summary}

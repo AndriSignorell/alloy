@@ -145,14 +145,8 @@ rates and proportions. \emph{Journal of Applied Statistics}, 31(7),
 799-815.
 }
 \seealso{
-Other regression.utils:
-\code{\link[=coefCI]{coefCI()}},
-\code{\link[=rSq]{rSq()}},
-\code{\link[=refLevel]{refLevel()}},
-\code{\link[=response]{response()}},
-\code{\link[=varImp]{varImp()}},
-\code{\link[=vif]{vif()}}
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 }
 \concept{goodness-of-fit}
 \concept{model-evaluation}
-\concept{regression.utils}

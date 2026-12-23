@@ -28,6 +28,15 @@ plotPartialResid()is this term linear in the logit
 plotBinnedResid() with varwhere in this predictor does the fit break
 
 
+
+
+Building blocks — for the numbers behind panel 1, or for several
+predictors on one page:
+FunctionPurpose
+binnedResid()compute the binned residuals without plotting
+panelBinnedResid()draw them as a panel of pharos::plotFacet()
+
+
 "><meta property="og:description" content="A fitted logistic model cannot be checked with the plots that work for
 a linear one. With a binary response the residuals carry no scatter to
 inspect - they lie on the two curves \(-\hat p\) and \(1-\hat p\) -
@@ -51,6 +60,15 @@ plotPartialResid()is this term linear in the logit
 plotBinnedResid() with varwhere in this predictor does the fit break
 
 
+
+
+Building blocks — for the numbers behind panel 1, or for several
+predictors on one page:
+FunctionPurpose
+binnedResid()compute the binned residuals without plotting
+panelBinnedResid()draw them as a panel of pharos::plotFacet()
+
+
 "><meta property="og:image" content="https://andrisignorell.github.io/alloy/logo.png"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
 
@@ -59,7 +77,7 @@ plotBinnedResid() with varwhere in this predictor does the fit break
 
     <a class="navbar-brand me-2" href="../index.html">alloy</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.0.0.932</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.0.0.933</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -95,7 +113,8 @@ inspect - they lie on the two curves \(-\hat p\) and \(1-\hat p\) -
 so every diagnostic here either aggregates observations before looking
 at them, or transforms them into something that is continuous under the
 model.</p>
-<p><strong>Panels of <code><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot()</a></code></strong> — drawn by <code><a href="plot.FitMod.html">plot.FitMod()</a></code> via <code>which</code>:</p><table class="table table"><tr><td>Panel</td><td>Function</td><td>Question</td></tr><tr><td>1</td><td><code><a href="plotBinnedResid.html">plotBinnedResid()</a></code></td><td>is the functional form right</td></tr><tr><td>2</td><td><code><a href="plotCalibration.html">plotCalibration()</a></code></td><td>are the predicted risks right</td></tr><tr><td>3</td><td><code><a href="quantileResid.html">quantileResid()</a></code> + <code>plotQQ()</code></td><td>is the whole distribution right</td></tr><tr><td>4</td><td><code><a href="plotInfluence.html">plotInfluence()</a></code></td><td>which observations drive the fit</td></tr><tr><td>5</td><td><code><a href="plotSeparation.html">plotSeparation()</a></code></td><td>do the predictions order the outcomes</td></tr></table><p><strong>Called directly</strong> — one panel per term, so no fixed panel number:</p><table class="table table"><tr><td>Function</td><td>Question</td></tr><tr><td><code><a href="plotPartialResid.html">plotPartialResid()</a></code></td><td>is this term linear in the logit</td></tr><tr><td><code><a href="plotBinnedResid.html">plotBinnedResid()</a></code> with <code>var</code></td><td>where in this predictor does the fit break</td></tr></table></div>
+<p><strong>Panels of <code><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot()</a></code></strong> — drawn by <code><a href="plot.FitMod.html">plot.FitMod()</a></code> via <code>which</code>:</p><table class="table table"><tr><td>Panel</td><td>Function</td><td>Question</td></tr><tr><td>1</td><td><code><a href="plotBinnedResid.html">plotBinnedResid()</a></code></td><td>is the functional form right</td></tr><tr><td>2</td><td><code><a href="plotCalibration.html">plotCalibration()</a></code></td><td>are the predicted risks right</td></tr><tr><td>3</td><td><code><a href="quantileResid.html">quantileResid()</a></code> + <code>plotQQ()</code></td><td>is the whole distribution right</td></tr><tr><td>4</td><td><code><a href="plotInfluence.html">plotInfluence()</a></code></td><td>which observations drive the fit</td></tr><tr><td>5</td><td><code><a href="plotSeparation.html">plotSeparation()</a></code></td><td>do the predictions order the outcomes</td></tr></table><p><strong>Called directly</strong> — one panel per term, so no fixed panel number:</p><table class="table table"><tr><td>Function</td><td>Question</td></tr><tr><td><code><a href="plotPartialResid.html">plotPartialResid()</a></code></td><td>is this term linear in the logit</td></tr><tr><td><code><a href="plotBinnedResid.html">plotBinnedResid()</a></code> with <code>var</code></td><td>where in this predictor does the fit break</td></tr></table><p><strong>Building blocks</strong> — for the numbers behind panel 1, or for several
+predictors on one page:</p><table class="table table"><tr><td>Function</td><td>Purpose</td></tr><tr><td><code><a href="binnedResid.html">binnedResid()</a></code></td><td>compute the binned residuals without plotting</td></tr><tr><td><code><a href="panelBinnedResid.html">panelBinnedResid()</a></code></td><td>draw them as a panel of <code><a href="https://andrisignorell.github.io/pharos/reference/plotFacet.html" class="external-link">pharos::plotFacet()</a></code></td></tr></table></div>
 
 
     <div class="section level2">

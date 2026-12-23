@@ -97,6 +97,7 @@
 #'
 #' @family data.split
 #' @concept modelling
+#' @concept sampling
 #'
 #' @export
 splitTrainTest <- function(x, p = 0.1, strata = NULL,

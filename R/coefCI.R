@@ -25,7 +25,10 @@
 #'
 
 
-#' @family regression.utils  
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
 #' @concept regression  
 #' @concept confidence-interval  
 #' @concept bootstrap

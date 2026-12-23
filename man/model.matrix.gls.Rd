@@ -33,3 +33,9 @@ model.matrix(mod)
 }
 
 }
+\seealso{
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
+}
+\concept{multicollinearity}
+\concept{regression}

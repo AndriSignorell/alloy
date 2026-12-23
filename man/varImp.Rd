@@ -46,14 +46,8 @@ plot(vi)
 \seealso{
 \code{\link{plot.varImp}}
 
-Other regression.utils:
-\code{\link[=coefCI]{coefCI()}},
-\code{\link[=pseudoRSq]{pseudoRSq()}},
-\code{\link[=rSq]{rSq()}},
-\code{\link[=refLevel]{refLevel()}},
-\code{\link[=response]{response()}},
-\code{\link[=vif]{vif()}}
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 }
 \concept{feature-selection}
 \concept{modelling}
-\concept{regression.utils}

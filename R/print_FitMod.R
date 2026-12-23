@@ -111,6 +111,7 @@
 
 #' @family modelling  
 #' @concept modelling
+#' @concept summary
 #'
 #'
 #' @export

@@ -1,7 +1,7 @@
 Package: alloy
 Type: Package
 Title: Unified Modeling Framework for Regression and Classification
-Version: 0.0.0.932
+Version: 0.0.0.933
 Authors@R: c(
   person("Andri", "Signorell", email = "andri@signorell.net", role = c("aut", "cre"))
   )
@@ -40,5 +40,5 @@ VignetteBuilder: R.rsp, knitr
 URL: https://andrisignorell.github.io/alloy/,
             https://github.com/AndriSignorell/alloy/
 BugReports: https://github.com/AndriSignorell/alloy/issues
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 LazyData: true

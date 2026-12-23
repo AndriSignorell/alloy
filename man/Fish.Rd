@@ -3,10 +3,7 @@
 \docType{data}
 \name{Fish}
 \alias{Fish}
-\title{A dataset containing information about 250 groups of visitors to a state park.
-This dataset is the standard textbook example for demonstrating Zero-Inflated
-Poisson (ZIP) and Zero-Inflated Negative Binomial (ZINB) regression models,
-as it contains an excess number of zeros in the count response variable.}
+\title{Camper Fishing and Catch Data (Fish Dataset)}
 \format{
 A data frame with 250 rows and 6 variables:
 \describe{

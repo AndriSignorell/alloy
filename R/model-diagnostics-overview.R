@@ -25,6 +25,14 @@
 #' | [plotPartialResid()] | is this term linear in the logit |
 #' | [plotBinnedResid()] with `var` | where in this predictor does the fit break |
 #'
+#' **Building blocks** — for the numbers behind panel 1, or for several
+#' predictors on one page:
+#'
+#' | Function | Purpose |
+#' |---|---|
+#' | [binnedResid()] | compute the binned residuals without plotting |
+#' | [panelBinnedResid()] | draw them as a panel of [pharos::plotFacet()] |
+#'
 #' @section Choosing among them:
 #' The three that answer different questions are the calibration curve,
 #' the binned residuals per predictor, and the influence plot: level,

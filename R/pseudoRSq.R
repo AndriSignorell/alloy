@@ -134,7 +134,10 @@
 #' rbind(aggregated = pseudoRSq(fitAgg, which = "all"),
 #'       single = pseudoRSq(fitInd, which = "all"))
 #'
-#' @family regression.utils
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
 #' @concept model-evaluation
 #' @concept goodness-of-fit
 #'

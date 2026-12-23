@@ -235,6 +235,7 @@
 #'
 #' @family data.split
 #' @concept model-evaluation
+#' @concept prediction-error
 #'
 #' @export
 crossVal <- function(fit, data = NULL, k = 10, repeats = 1, folds = NULL,

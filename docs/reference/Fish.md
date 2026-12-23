@@ -1,4 +1,4 @@
-# A dataset containing information about 250 groups of visitors to a state park. This dataset is the standard textbook example for demonstrating Zero-Inflated Poisson (ZIP) and Zero-Inflated Negative Binomial (ZINB) regression models, as it contains an excess number of zeros in the count response variable.
+# Camper Fishing and Catch Data (Fish Dataset)
 
 A dataset containing information about 250 groups of visitors to a state
 park. This dataset is the standard textbook example for demonstrating

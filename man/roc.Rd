@@ -71,6 +71,7 @@ rCV$auc
 
 Other roc:
 \code{\link[=bestCut]{bestCut()}},
+\code{\link[=confint.roc]{confint.roc()}},
 \code{\link[=lift]{lift()}},
 \code{\link[=rocTest]{rocTest()}}
 }

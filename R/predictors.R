@@ -32,6 +32,7 @@
 #'
 #' @family modelling
 #' @concept modelling
+#' @concept regression
 #'
 #' @examples
 #' fitLogit <- fitMod(admit ~ gre + gpa + rank, Admit, engine = "logit")

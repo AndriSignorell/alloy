@@ -67,13 +67,8 @@ refLevel(m2)
 \seealso{
 \code{\link[stats]{contrasts}}, \code{\link[stats]{contr.treatment}}
 
-Other regression.utils:
-\code{\link[=coefCI]{coefCI()}},
-\code{\link[=pseudoRSq]{pseudoRSq()}},
-\code{\link[=rSq]{rSq()}},
-\code{\link[=response]{response()}},
-\code{\link[=varImp]{varImp()}},
-\code{\link[=vif]{vif()}}
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 }
+\concept{factor-handling}
 \concept{regression}
-\concept{regression.utils}

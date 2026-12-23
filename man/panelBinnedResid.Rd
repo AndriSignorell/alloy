@@ -45,5 +45,4 @@ pharos::plotFacet(bins, dim = c(1, 3), FUN = panelBinnedResid,
 logistic models in alloy.
 }
 \concept{binary-outcome}
-\concept{panel}
 \concept{regression-diagnostics}

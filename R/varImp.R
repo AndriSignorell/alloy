@@ -33,7 +33,10 @@
 #'
 #' @seealso \code{\link{plot.varImp}}
 
-#' @family regression.utils  
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
 #' @concept feature-selection  
 #' @concept modelling
 #'
@@ -187,6 +190,14 @@ varImp <- function(x, scale = c("max", "sum", "none"), sorted = TRUE, ...) {
 #' plot(varImp(fitRf))
 #'
 #' @seealso \code{\link{varImp}}
+#'
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
+#' @concept feature-selection
+#' @concept dotchart
+#'
 #' @export
 plot.varImp <- function(x, main = "Variable Importance",
                         xlab = "Importance",

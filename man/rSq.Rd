@@ -95,17 +95,11 @@ rSq(fit, conf.level = 0.95, sides = "left", R = 1000)
 
 }
 \seealso{
-\code{\link[stats]{lm}}, \code{\link[stats]{summary.lm}}
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
 
-Other regression.utils:
-\code{\link[=coefCI]{coefCI()}},
-\code{\link[=pseudoRSq]{pseudoRSq()}},
-\code{\link[=refLevel]{refLevel()}},
-\code{\link[=response]{response()}},
-\code{\link[=varImp]{varImp()}},
-\code{\link[=vif]{vif()}}
+\code{\link[stats]{lm}}, \code{\link[stats]{summary.lm}}
 }
 \concept{bootstrap}
 \concept{confidence-interval}
 \concept{regression}
-\concept{regression.utils}

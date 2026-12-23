@@ -22,6 +22,15 @@
 #' @return a named numeric vector with components \code{diff},
 #'   \code{lci}, and \code{uci}.
 #'
+#' @seealso \code{\link{coefCI}}
+#'
+#' @seealso
+#' [regression-overview] for an overview of the regression utilities in
+#' alloy.
+#'
+#' @concept regression
+#' @concept confidence-interval
+#'
 #' @examples
 #' fit <- lm(mpg ~ cyl + disp + hp, data = mtcars)
 #' coefDiffCI(fit, c("cyl", "hp"))

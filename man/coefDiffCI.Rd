@@ -45,3 +45,11 @@ fit <- lm(mpg ~ cyl + disp + hp, data = mtcars)
 coefDiffCI(fit, c("cyl", "hp"))
 
 }
+\seealso{
+\code{\link{coefCI}}
+
+\link{regression-overview} for an overview of the regression utilities in
+alloy.
+}
+\concept{confidence-interval}
+\concept{regression}

@@ -77,9 +77,10 @@ analyze and compare ROC curves. \emph{BMC Bioinformatics}, \bold{12},
 
 Other roc:
 \code{\link[=bestCut]{bestCut()}},
+\code{\link[=confint.roc]{confint.roc()}},
 \code{\link[=lift]{lift()}},
 \code{\link[=roc]{roc()}}
 }
-\concept{hypothesis-testing}
+\concept{hypothesis-test}
 \concept{model-evaluation}
 \concept{roc}
